@@ -2,7 +2,7 @@
 
 用中文或英文搜索，把图标拖入画布。
 
-**[下载 GBY-Thiings v0.1.3（ZIP）](https://github.com/22646998/GBY-Thiings/raw/refs/heads/main/GBY-Thiings-0.1.3.zip)**　·　适用于 macOS 上的 Sketch
+**[下载 GBY-Thiings v0.1.3（ZIP）](https://github.com/22646998/GBY-Thiings/releases/download/v0.1.3/GBY-Thiings-0.1.3.zip)**　·　适用于 macOS 上的 Sketch
 
 ![GBY-Thiings v0.1.3 的3D 图标库面板与示例](preview.png)
 
