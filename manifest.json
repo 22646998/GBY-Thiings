@@ -1,7 +1,7 @@
 {
   "name": "GBY-Thiings",
   "identifier": "local.gby.sketch.thiings",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "author": "GBY",
   "icon": "icon.png",
   "description": "用中文或英文搜索 3D 图标，拖到画布插入，自动同步官网目录。",
@@ -11,12 +11,20 @@
       "identifier": "thiings.open",
       "script": "main.js",
       "handler": "onRun"
+    },
+    {
+      "name": "关闭面板",
+      "identifier": "thiings.close",
+      "script": "main.js",
+      "handler": "onClose"
     }
   ],
   "menu": {
     "title": "GBY-Thiings",
     "items": [
-      "thiings.open"
+      "thiings.open",
+      "-",
+      "thiings.close"
     ]
   },
   "appcast": "https://raw.githubusercontent.com/22646998/GBY-Thiings/main/appcast.json",
