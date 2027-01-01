@@ -2,9 +2,9 @@
 
 用中文或英文搜索，把图标拖入画布。
 
-**[下载 GBY-Thiings v0.1.3（ZIP）](https://github.com/22646998/GBY-Thiings/releases/download/v0.1.3/GBY-Thiings-0.1.3.zip)**　·　适用于 macOS 上的 Sketch
+**[下载 GBY-Thiings v0.1.4（ZIP）](https://github.com/22646998/GBY-Thiings/releases/download/v0.1.4/GBY-Thiings-0.1.4.zip)**　·　适用于 macOS 上的 Sketch
 
-![GBY-Thiings v0.1.3 的3D 图标库面板与示例](preview.png)
+![GBY-Thiings v0.1.4 · 3D 图标库面板与示例](preview.png)
 
 **支持二次编辑。** 插入后可以在 Sketch 中移动、缩放或替换图片图层。Thiings 提供的是渲染好的位图，无法直接编辑图中的三维模型或矢量路径。
 
@@ -13,6 +13,10 @@
 1. 下载上方的 ZIP 文件并解压。
 2. 双击 `GBY-Thiings.sketchplugin`，在 Sketch 中确认安装。
 3. 打开 Sketch 的「插件」菜单，选择「GBY-Thiings」中的「3D 图标库」。
+
+## 版本更新
+
+从 v0.1.4 起，Sketch 会根据[版本信息](appcast.json)检查更新，并在有新版时提示安装。使用早期版本的用户，请先手动安装一次本页的 ZIP。
 
 ## 使用
 
@@ -36,4 +40,6 @@
 python3 build.py
 ```
 
-生成的安装包位于 `dist/GBY-Thiings-0.1.3.zip`。
+生成的安装包位于 `dist/GBY-Thiings-0.1.4.zip`。
+
+构建时还会生成 dist/appcast.json。发布新版时，先将 ZIP 上传到对应的 GitHub Release，再用构建生成的 JSON 更新仓库根目录的 appcast.json。如果在自己的仓库发布，请同时修改 manifest.json 中的 homepage 和 appcast 地址。
