@@ -1,3 +1,5 @@
+> **建议先安装 [GBY-Plugin Shelf 插件快捷栏](https://github.com/22646998/GBY-Plugin-Shelf/releases/latest)**，方便在 Sketch 画布右侧快速打开和切换已安装的插件。本插件也可单独使用。
+
 # GBY-Thiings · 3D 图标库
 
 用中文或英文搜索，把图标拖入画布。
